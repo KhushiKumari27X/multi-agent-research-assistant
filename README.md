@@ -4,9 +4,10 @@ An **Agentic AI** application built using **LangGraph** that autonomously plans 
 
 The project demonstrates **AI agent orchestration, workflow routing, parallel execution, retrieval-augmented research (RAG-style search), prompt engineering, and automated report generation** using modern LLM frameworks.
 
-🔗 **Live Demo:** https://multi-agent-research-assistant-npezian4c7sdecupepan44.streamlit.app/
+## 🔗 Links
 
-🔗 **GitHub:** https://github.com/KhushiKumari27X/multi-agent-research-assistant
+-  **Live Demo:** [Launch App](https://multi-agent-research-assistant-npezian4c7sdecupepan44.streamlit.app)
+-  **GitHub:** [Repository](https://github.com/KhushiKumari27X/multi-agent-research-assistant)
 ---
 
 # Features
