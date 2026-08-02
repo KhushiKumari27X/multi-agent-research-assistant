@@ -6,7 +6,7 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 
 🔗 **Live Demo:** https://multi-agent-research-assistant-npezian4c7sdecupepan44.streamlit.app/
 
-🔗 **GitHub:** 
+🔗 **GitHub:** https://github.com/KhushiKumari27X/multi-agent-research-assistant
 ---
 
 # Features
