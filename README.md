@@ -1,24 +1,23 @@
 # Multi-Agent Research Assistant
 
-An **Agentic AI** application built with **LangGraph** that autonomously plans research tasks, performs web search, coordinates multiple AI agents, and generates structured research reports with citations and relevant images.
+An **Agentic AI** application built using **LangGraph** that autonomously plans research tasks, performs web search, coordinates multiple AI agents, and generates structured research reports with citations and relevant images.
 
-The project demonstrates **AI agent orchestration, parallel execution, retrieval-augmented research, prompt engineering, and automated report generation** using modern LLM frameworks.
+The project demonstrates **AI agent orchestration, workflow routing, parallel execution, retrieval-augmented research (RAG-style search), prompt engineering, and automated report generation** using modern LLM frameworks.
 
 ---
 
 # Features
 
-- Multi-Agent workflow using LangGraph
-- AI Orchestrator for workflow coordination
-- Planner Agent for research planning
-- Router Agent for dynamic task routing
-- Parallel Worker Agents for concurrent execution
-- Reducer Agent for result aggregation
-- Web Search using Tavily Search API
+- Multi-Agent workflow powered by LangGraph
+- Planner Agent for research task decomposition
+- Router Agent for deciding whether external web research is required
+- Research Agent using Tavily Search API
+- Parallel Worker Agents for generating report sections
+- Reducer Agent for aggregating outputs into a coherent report
 - LLM-powered report generation using Groq (Llama 3.3)
 - Automatic citation generation
 - Automatic image retrieval and placement
-- Markdown research report generation
+- Markdown report generation
 - Interactive Streamlit-based user interface
 
 ---
@@ -26,55 +25,62 @@ The project demonstrates **AI agent orchestration, parallel execution, retrieval
 # Architecture
 
 ```text
-               User Query
-                    │
-                    ▼
-            Planner Agent
-                    │
-                    ▼
-             Router Agent
-                    │
-        ┌───────────┴───────────┐
-        ▼                       ▼
-   Worker Agent 1         Worker Agent 2
-        │                       │
-        └───────────┬───────────┘
-                    ▼
-             Reducer Agent
-                    │
-                    ▼
-          Report Generation
-                    │
-                    ▼
-              Streamlit UI
+                     User
+                       │
+                       ▼
+              Research Topic Input
+                       │
+                       ▼
+               Planner Agent
+      (Breaks topic into subtasks)
+                       │
+                       ▼
+               Router Agent
+ (Determines if web research is required)
+                       │
+           ┌───────────┴───────────┐
+           ▼                       ▼
+   Research Agent          Worker Agents
+ (Tavily Web Search)   (Generate report sections)
+           └───────────┬───────────┘
+                       ▼
+               Reducer Agent
+     (Combines all generated sections)
+                       │
+                       ▼
+          Report Generation Agent
+    (Adds citations & relevant images)
+                       │
+                       ▼
+                 Streamlit UI
 ```
 
 ---
 
 # Tech Stack
 
-## AI Frameworks
+### AI Frameworks
 
 - LangGraph
 - LangChain
 
-## Large Language Model
+### Large Language Model
 
 - Groq (Llama 3.3)
 
-## Search
+### Search
 
 - Tavily Search API
 
-## Backend
+### Backend
 
 - Python
 
-## Frontend
+### Frontend
 
 - Streamlit
 
-## Utilities
+### Utilities
 
 - python-dotenv
 
@@ -93,7 +99,7 @@ multi-agent-research-assistant/
 │   ├── Development notebooks
 │
 ├── sample_reports/
-│   ├── Generated research reports
+│   ├── Example generated reports
 │
 ├── images/
 │   ├── Generated images
@@ -101,65 +107,19 @@ multi-agent-research-assistant/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-```
 
 ---
 
-# Installation
+# Workflow
 
-Clone the repository
-
-```bash
-git clone https://github.com/KhushiKumari27X/multi-agent-research-assistant.git
-
-cd multi-agent-research-assistant
-```
-
-Create a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment
-
-### Windows
-
-```bash
-.venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-source .venv/bin/activate
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-# Environment Variables
-
-Create a `.env` file in the project root.
-
-```text
-GROQ_API_KEY=your_groq_api_key
-TAVILY_API_KEY=your_tavily_api_key
-OPENAI_API_KEY=your_openai_api_key
-```
-
----
-
-# Run the Application
-
-```bash
-streamlit run app/bwa_frontend.py
-```
+1. User enters a research topic.
+2. Planner Agent breaks the topic into smaller research tasks.
+3. Router Agent determines whether web search is required.
+4. Research Agent retrieves relevant information using Tavily Search.
+5. Multiple Worker Agents generate different sections of the report in parallel.
+6. Reducer Agent merges all outputs into a structured report.
+7. The Report Generation Agent formats the final report with citations and relevant images.
+8. The completed report is displayed in the Streamlit interface.
 
 ---
 
@@ -168,31 +128,47 @@ streamlit run app/bwa_frontend.py
 - Agentic AI
 - Multi-Agent Systems
 - AI Workflow Orchestration
-- Parallel AI Agent Execution
+- LangGraph State Graph
+- Parallel Agent Execution
 - Prompt Engineering
 - LLM Integration
 - Retrieval-Augmented Research
 - API Integration
-- Report Generation Pipeline
+- Automated Report Generation
+
+---
+
+# Sample Output
+
+The generated report includes:
+
+- Executive Summary
+- Introduction
+- Research Findings
+- Recent Developments
+- Supporting Evidence
+- Citations
+- Relevant Images
+- Conclusion
 
 ---
 
 # Future Enhancements
 
-- PDF and DOCX export
+- PDF & DOCX export
 - User authentication
 - Report history
 - Agent memory
-- Multiple report templates
 - Vector database integration
-- Additional research tools
-- Docker deployment
+- Additional search providers
+- Docker support
+- Cloud deployment
 
 ---
 
 # Screenshots
 
-### Home Page
+## Home Page
 
 > Add a screenshot after deployment.
 
@@ -200,7 +176,7 @@ streamlit run app/bwa_frontend.py
 images/home.png
 ```
 
-### Generated Report
+## Generated Report
 
 > Add a screenshot after generating a report.
 
@@ -210,18 +186,12 @@ images/report.png
 
 ---
 
-# License
-
-This project is licensed under the MIT License.
 
 ---
 
 # Author
 
 **Khushi Kumari**
-
-B.Tech Computer Science Student
-
 GitHub: https://github.com/KhushiKumari27X
 
-LinkedIn: *Add your LinkedIn profile link here.*
+LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
