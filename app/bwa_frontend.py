@@ -221,6 +221,53 @@ def extract_title_from_md(md: str, fallback: str) -> str:
 # Streamlit UI
 # -----------------------------
 st.set_page_config(page_title="AI Report Writer", layout="wide")
+st.markdown("""
+<style>
+
+/* ===========================
+   Report Typography
+=========================== */
+
+h1 {
+    font-size: 2.3rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin-top: 0.3rem !important;
+    margin-bottom: 0.8rem !important;
+}
+
+h2 {
+    font-size: 1.7rem !important;
+    font-weight: 650 !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 0.6rem !important;
+}
+
+h3 {
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+}
+
+p {
+    font-size: 1rem !important;
+    line-height: 1.8 !important;
+}
+
+ul, ol {
+    font-size: 1rem !important;
+    line-height: 1.8 !important;
+}
+
+table {
+    font-size: 0.95rem !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+</style>
+""", unsafe_allow_html=True)
 
 st.title("Multi-Agent Research Assistant")
 
