@@ -15,7 +15,7 @@ import streamlit as st
 # -----------------------------
 # Import your compiled LangGraph app
 # -----------------------------
-from app.bwa_backend import app
+from bwa_backend import app
 
 
 # -----------------------------
