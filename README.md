@@ -193,5 +193,3 @@ images/report.png
 
 **Khushi Kumari**
 GitHub: https://github.com/KhushiKumari27X
-
-LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
