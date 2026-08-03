@@ -10,6 +10,21 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 -  **GitHub:** [Repository](https://github.com/KhushiKumari27X/multi-agent-research-assistant)
 ---
 
+## Demo
+
+### Chat Interface
+
+![Report](assets/main.png)
+
+---
+
+### Employee Context + Personalized Response
+
+![](assets/sec.png)
+
+---
+
+
 # Features
 
 - Multi-Agent workflow powered by LangGraph
@@ -27,6 +42,7 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 ---
 
 # Architecture
+![Architecture](assets/arch_dig.png)
 
 ```text
                      User
