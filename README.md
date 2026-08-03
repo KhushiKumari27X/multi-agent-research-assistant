@@ -12,13 +12,11 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 
 ## Demo
 
-### Chat Interface
+### Report
 
 ![Report](assets/main.png)
 
 ---
-
-### Employee Context + Personalized Response
 
 ![](assets/sec.png)
 
