@@ -156,21 +156,6 @@ multi-agent-research-assistant/
 
 ---
 
-# Sample Output
-
-The generated report includes:
-
-- Executive Summary
-- Introduction
-- Research Findings
-- Recent Developments
-- Supporting Evidence
-- Citations
-- Relevant Images
-- Conclusion
-
----
-
 # Future Enhancements
 
 - PDF & DOCX export
@@ -181,29 +166,6 @@ The generated report includes:
 - Additional search providers
 - Docker support
 - Cloud deployment
-
----
-
-# Screenshots
-
-## Home Page
-
-> Add a screenshot after deployment.
-
-```
-images/home.png
-```
-
-## Generated Report
-
-> Add a screenshot after generating a report.
-
-```
-images/report.png
-```
-
----
-
 
 ---
 
