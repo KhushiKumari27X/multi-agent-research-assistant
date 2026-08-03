@@ -14,11 +14,11 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 
 ### Report
 
-![Report](assets/main.png)
+![Report](screenshots/main.png)
 
 ---
 
-![](assets/sec.png)
+![](screenshots/sec.png)
 
 ---
 
@@ -40,7 +40,7 @@ The project demonstrates **AI agent orchestration, workflow routing, parallel ex
 ---
 
 # Architecture
-![Architecture](assets/arch_dig.png)
+![Architecture](screenshots/arch_dig.png)
 
 ```text
                      User
